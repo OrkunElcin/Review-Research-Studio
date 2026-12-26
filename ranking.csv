@@ -1,0 +1,5 @@
+"implementation","test","run_1_ms","run_2_ms","run_3_ms","run_4_ms","median_ms","process_peak_to_date_MiB","rank_order_sha256_prefix"
+"Python","bm25","508.1","627","532.2","533.7","532.95","84","467c095a66cd"
+"Python","scientific_bm25","594","597.5","571.6","561.4","582.8","84","4d16817bd9f0"
+"Studio 3 C++","bm25","124.2","127.4","121.8","133.9","125.8","30.6","467c095a66cd"
+"Studio 3 C++","scientific_bm25","154.6","152.3","143.1","173.6","153.45","30.9","4d16817bd9f0"

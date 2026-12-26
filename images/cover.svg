@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="230" viewBox="0 0 1120 230" role="img" aria-labelledby="title">
+<title id="title">Review Research Studio</title>
+<g font-family="Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="bg" x2="1" y2=".24"><stop stop-color="#0c2135"/><stop offset=".61" stop-color="#123850"/><stop offset="1" stop-color="#075858"/></linearGradient>
+<linearGradient id="logo" x2="0" y2="1"><stop stop-color="#1a4161"/><stop offset="1" stop-color="#0b2035"/></linearGradient>
+<clipPath id="frame"><rect width="1120" height="230" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1120" height="230" fill="url(#bg)"/>
+<g fill="none" stroke="#8ae3d9" stroke-opacity=".17">
+<circle cx="964" cy="134" r="129"/><circle cx="964" cy="134" r="159"/><circle cx="964" cy="134" r="189"/><circle cx="964" cy="134" r="219"/>
+</g>
+<g transform="translate(46 56)">
+<rect width="118" height="118" rx="27" fill="url(#logo)"/>
+<path d="M13 79l46-22 46 22-46 22z" fill="#3f9da6"/>
+<path d="M13 59l46-22 46 22-46 23z" fill="#78dcd1"/>
+<path d="M13 39l46-22 46 22-46 23z" fill="#eefff9"/>
+</g>
+<text x="190" y="105" font-weight="700" font-size="47" letter-spacing="-1.45" fill="#ffffff">Review Research Studio</text>
+<text x="192" y="150" fill="#cdf4ee" font-size="24">Literature reviews for Windows and Linux</text>
+<g transform="translate(828 24) rotate(10 101 120)">
+<rect width="211" height="241" rx="13" fill="#49b9ae"/><rect x="18" y="17" width="175" height="182" rx="6" fill="#a9e7df"/>
+</g>
+<g transform="translate(795 41) rotate(-9 105 105)">
+<rect x="4" y="6" width="206" height="243" rx="12" fill="#052338" opacity=".25"/>
+<rect width="206" height="243" rx="12" fill="#f5ffff"/>
+<rect x="21" y="20" width="94" height="7" rx="3.5" fill="#057b73"/>
+<rect x="21" y="39" width="152" height="13" rx="3" fill="#103852"/>
+<path d="M151 0h24v43l-12-8-12 8z" fill="#ffbb3e"/>
+<rect x="20" y="72" width="167" height="27" rx="6" fill="#b8efe6"/>
+<g fill="none" stroke="#0c8a7f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M30 85l4 4 8-9M30 116l4 4 8-9M30 147l4 4 8-9M30 178l4 4 8-9"/>
+</g>
+<path d="M54 85h108M54 116h81M54 147h98M54 178h108M54 209h66" fill="none" stroke="#456d7f" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g transform="translate(997 126)">
+<path d="M29 31l43 46" stroke="#072f43" stroke-width="21" stroke-linecap="round"/>
+<path d="M35 36l37 41" stroke="#ffb842" stroke-width="14" stroke-linecap="round"/>
+<circle r="48" fill="#0b3850"/><circle r="41" fill="#ebfffc" stroke="#75e5cf" stroke-width="7"/>
+<path d="M-24 13l14-24L8 4l16-23M-10-11l12 31 22-39" fill="none" stroke="#248880" stroke-width="3"/>
+<g fill="#0b4051"><circle cx="-24" cy="13" r="5"/><circle cx="-10" cy="-11" r="6"/><circle cx="8" cy="4" r="5"/><circle cx="2" cy="20" r="4"/></g><circle cx="24" cy="-19" r="6" fill="#ffae29"/>
+</g>
+</g>
+</g></svg>
