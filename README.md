@@ -16,7 +16,7 @@
 
 **New in 3.0.2** · Run Qwen3.5 4B locally on CPU without Ollama. When Paper Reader 2.2.1 is running, both apps can use the same loaded model for compatible requests.
 
-For Ubuntu or Debian, choose **DEB** to add Studio to the applications menu. Choose **TAR.GZ** to run it from a folder. These packages have no verified publisher signature. A macOS build is currently unavailable.
+For Ubuntu or Debian, choose **DEB** to add Studio to the applications menu. Choose **TAR.GZ** to run it from a folder. These packages have no verified publisher signature. A macOS build is currently unavailable. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
 
 [![Research workspace with a sample review on nickel-based superalloys, its topics and editable Boolean queries](images/research.png)](images/research.png)
 

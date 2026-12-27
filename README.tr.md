@@ -16,7 +16,7 @@
 
 **3.0.2’deki yenilikler** · Qwen3.5 4B modelini Ollama olmadan işlemcide kullanabilirsiniz. Paper Reader 2.2.1 açıkken iki uygulama uyumlu isteklerde aynı modeli paylaşabilir.
 
-Ubuntu veya Debian’da uygulama menüsüne eklemek için **DEB** paketini seçin. Bir klasörden çalıştırmak için **TAR.GZ** arşivini indirin. Paketlerde doğrulanmış yayıncı imzası yoktur. Bu sürüm için henüz macOS paketi bulunmuyor.
+Ubuntu veya Debian’da uygulama menüsüne eklemek için **DEB** paketini seçin. Bir klasörden çalıştırmak için **TAR.GZ** arşivini indirin. Paketlerde doğrulanmış yayıncı imzası yoktur. Bu sürüm için henüz macOS paketi bulunmuyor. Mac sürümü için Apple Silicon (M1 veya sonrası) ve macOS 15 ya da üzeri gerekiyor. Intel işlemcili Mac’ler desteklenmiyor.
 
 [![Nikel bazlı süper alaşımlarla ilgili örnek proje, araştırma konuları ve düzenlenebilir Boolean sorguları](images/research.png)](images/research.png)
 
