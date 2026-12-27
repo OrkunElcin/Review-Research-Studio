@@ -21,6 +21,10 @@ The wizard opens on first launch. Choose **Not now** to postpone it. Reopen it f
 
 Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 3.0.2, the local Qwen3.5 4B engine runs on the CPU.
 
+Windows 3.0.4 shares both Qwen timers with Paper Reader 2.2.3. Open **Sources & settings → Local AI · Qwen** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
+
+Both timers start when the last request finishes. Set the sleep delay to zero to disable automatic sleep, or the keep-alive time to zero to unload after each request. The apps also work independently. If you edit both windows at once, the second window shows the latest values for review before saving. Critical memory pressure can release the idle model sooner.
+
 1. **Components.** Full setup selects all supported options. Custom setup lets you choose local Qwen, semantic search and supported hardware acceleration separately. The recommended model depends on the computer. Optional downloads can add several GB.
 2. **Catalogue keys.** Enter only the keys you have. Blank fields keep saved keys.
 3. **Cloud AI.** Optional. Review what the selected provider receives before enabling access.
@@ -43,11 +47,11 @@ Updates reuse the API keys for the same user account on the same computer. Leave
 
 These packages have no verified publisher signature. Compare the SHA-256 of your download with the value under its filename to check that it matches the published copy.
 
-**Windows 3.0.3 · Linux 3.0.2**
+**Windows 3.0.4 · Linux 3.0.2**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.3/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe)
 
-`df8f35b67d27d70f07084349cf2105993433410619c2d0f0bfb6b66861660004`
+`c3c7e547aad4e9a6d976679ac9e302389e4a3f5663b10443b1c34f473dfcd276`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 

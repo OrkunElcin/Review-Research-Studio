@@ -7,14 +7,14 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.3/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows.svg" width="32%" alt="Download the Windows installer"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows.svg" width="32%" alt="Download the Windows installer"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Download the Linux DEB package"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive.svg" width="32%" alt="Download the portable Linux TAR.GZ archive"></a>
 </p>
 
-**Windows 3.0.3** · x64 · **Linux 3.0.2** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.3)
+**Windows 3.0.4** · x64 · **Linux 3.0.2** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.4)
 
-**Windows update** · Windows 3.0.3 chooses a local Qwen backend based on your hardware and available memory. When Paper Reader 2.2.2 uses the same compatible model, the two apps can share one loaded copy.
+**Windows update** · Windows 3.0.4 shares both Qwen timers with Paper Reader 2.2.3. Open **Sources & settings → Local AI · Qwen** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
 
 For Ubuntu or Debian, choose **DEB** to add Studio to the applications menu. Choose **TAR.GZ** to run it from a folder. These packages have no verified publisher signature. A macOS build is currently unavailable. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
 

@@ -21,6 +21,10 @@
 
 Windows’ta desteklenen NVIDIA kartlarında CUDA, AMD ve Intel Arc dahil uyumlu kartlarda Vulkan kullanılabilir. Kurulum uygun CUDA bileşenlerini indirebilir. Gerekirse işlemci devreye girer. Qwen modelini kurulumda veya ayarlardan seçip indirin. Modeli paylaşmak için iki uygulamayı aynı Windows hesabında çalıştırıp aynı GGUF dosyasını seçin. En fazla 8.192 token bağlam isteyen uyumlu istekler sırayla işlenir. Bir süre kullanılmadığında modelin yeniden yüklenmesi zaman alabilir. Linux 3.0.2 yerel Qwen3.5 4B modelini işlemcide çalıştırır.
 
+Windows 3.0.4 sürümünde iki Qwen süresini de **Kaynaklar ve ayarlar → Yerel YZ · Qwen** bölümünden değiştirebilirsiniz. Süreler Paper Reader 2.2.3 ile ortaktır. Varsayılan ayarlarda Qwen, bellek azsa 45 saniye boşta kaldığında uyur ve 300 saniye kullanılmadığında kapanır.
+
+İki süre de son yanıt tamamlandığında başlar. Uyku süresini sıfırlarsanız otomatik uyku kapanır. Bellekte tutma süresini sıfırlarsanız model her istekten sonra kapanır. Uygulamalar ayrı ayrı da çalışır. İki pencerede aynı anda değişiklik yaparsanız ikinci pencere kaydetmeden önce güncel değerleri gösterir. Bellek kritik düzeye inerse boşta bekleyen model daha erken kapanabilir.
+
 1. **Bileşenler.** Tam kurulum desteklenen seçenekleri işaretler. Özel kurulumda yerel Qwen, anlamsal sıralama ve desteklenen donanım hızlandırmasını ayrı ayrı seçebilirsiniz. Önerilen model bilgisayara göre değişir. Ek indirmeler birkaç GB tutabilir.
 2. **Katalog anahtarları.** Yalnızca sahip olduğunuz anahtarları girin. Boş alanlar kayıtlı anahtarları silmez.
 3. **Bulut YZ.** İsteğe bağlıdır. Etkinleştirmeden önce hangi verilerin hizmet sağlayıcısına gönderileceğini inceleyin.
@@ -43,11 +47,11 @@ Aynı bilgisayarda aynı kullanıcı hesabıyla güncelleme yaptığınızda API
 
 Paketlerin doğrulanmış yayıncı imzası yoktur. İndirdiğiniz dosyanın SHA-256 değerini aşağıdaki değerle karşılaştırın. Eşleşme dosyanın yayımlanan kopyayla aynı olduğunu kontrol etmenizi sağlar.
 
-**Windows 3.0.3 · Linux 3.0.2**
+**Windows 3.0.4 · Linux 3.0.2**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.3/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe)
 
-`df8f35b67d27d70f07084349cf2105993433410619c2d0f0bfb6b66861660004`
+`c3c7e547aad4e9a6d976679ac9e302389e4a3f5663b10443b1c34f473dfcd276`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 
