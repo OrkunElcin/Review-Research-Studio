@@ -7,14 +7,14 @@
 ## Paketi indir
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows-tr.svg" width="32%" alt="Windows kurulum dosyasını indir"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.3/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows-tr.svg" width="32%" alt="Windows kurulum dosyasını indir"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive-tr.svg" width="32%" alt="Linux TAR.GZ arşivini indir"></a>
 </p>
 
-**Windows 3.0.2** · x64 · **Linux 3.0.2** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.tr.md#paketler) · [Sürüm notları](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.2)
+**Windows 3.0.3** · x64 · **Linux 3.0.2** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.tr.md#paketler) · [Sürüm notları](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.3)
 
-**3.0.2’deki yenilikler** · Qwen3.5 4B modelini Ollama olmadan işlemcide kullanabilirsiniz. Paper Reader 2.2.1 açıkken iki uygulama uyumlu isteklerde aynı modeli paylaşabilir.
+**Windows güncellemesi** · Windows 3.0.3, yerel Qwen modelini çalıştırmak için donanımınıza ve kullanılabilir belleğe göre seçim yapar. Paper Reader 2.2.2 ile aynı uyumlu modeli seçtiğinizde iki uygulama bellekteki tek kopyayı paylaşabilir.
 
 Ubuntu veya Debian’da uygulama menüsüne eklemek için **DEB** paketini seçin. Bir klasörden çalıştırmak için **TAR.GZ** arşivini indirin. Paketlerde doğrulanmış yayıncı imzası yoktur. Bu sürüm için henüz macOS paketi bulunmuyor. Mac sürümü için Apple Silicon (M1 veya sonrası) ve macOS 15 ya da üzeri gerekiyor. Intel işlemcili Mac’ler desteklenmiyor.
 

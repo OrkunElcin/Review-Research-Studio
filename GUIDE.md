@@ -19,7 +19,7 @@ The wizard opens on first launch. Choose **Not now** to postpone it. Reopen it f
 
 [![Custom setup with a recommended Qwen model, semantic ranking and optional GPU acceleration](images/setup.png)](images/setup.png)
 
-On Windows and Linux, Automatic or CPU can use llama.cpp for Qwen3.5 4B. Download the weights separately. With the same model file, Studio can share Paper Reader’s local model for requests with contexts up to 8,192 tokens. Requests run one at a time.
+Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 3.0.2, the local Qwen3.5 4B engine runs on the CPU.
 
 1. **Components.** Full setup selects all supported options. Custom setup lets you choose local Qwen, semantic search and supported hardware acceleration separately. The recommended model depends on the computer. Optional downloads can add several GB.
 2. **Catalogue keys.** Enter only the keys you have. Blank fields keep saved keys.
@@ -43,11 +43,11 @@ Updates reuse the API keys for the same user account on the same computer. Leave
 
 These packages have no verified publisher signature. Compare the SHA-256 of your download with the value under its filename to check that it matches the published copy.
 
-**Windows 3.0.2 · Linux 3.0.2**
+**Windows 3.0.3 · Linux 3.0.2**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.3/ReviewResearchStudio-Windows-Setup.exe)
 
-`16adde606097bea22fb84d29d2b6fb25eda6a38abe9ad93375dca64826a9e1ed`
+`df8f35b67d27d70f07084349cf2105993433410619c2d0f0bfb6b66861660004`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 
