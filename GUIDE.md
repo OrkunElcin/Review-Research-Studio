@@ -6,7 +6,7 @@
 
 **Windows x64** — Open the installer. Choose English or Turkish, an installation folder and shortcuts. Use an empty folder or the registered folder for an update. An older 2.x installation can stay in its own folder. Close a project in one version before opening it in the other.
 
-**Linux x86-64** — Both packages were tested on Ubuntu 22.04. They require a compatible desktop environment, glibc 2.35 or later and system graphics libraries. Python is bundled on both platforms.
+**Linux x86-64** — Both packages were tested on Ubuntu 22.04. They require a compatible desktop environment, glibc 2.35 or later and system graphics libraries. Install libgomp1 and OpenSSL 3 for local Qwen in the portable archive. Python is bundled on both platforms.
 
 | Package | Install | Remove |
 | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ The wizard opens on first launch. Choose **Not now** to postpone it. Reopen it f
 
 [![Custom setup with a recommended Qwen model, semantic ranking and optional GPU acceleration](images/setup.png)](images/setup.png)
 
-On Windows, Automatic or CPU can use llama.cpp for Qwen3.5 4B. Download the weights separately. With the same model file, Studio can share Paper Reader’s local model for requests with contexts up to 8,192 tokens. Requests run one at a time.
+On Windows and Linux, Automatic or CPU can use llama.cpp for Qwen3.5 4B. Download the weights separately. With the same model file, Studio can share Paper Reader’s local model for requests with contexts up to 8,192 tokens. Requests run one at a time.
 
 1. **Components.** Full setup selects all supported options. Custom setup lets you choose local Qwen, semantic search and supported hardware acceleration separately. The recommended model depends on the computer. Optional downloads can add several GB.
 2. **Catalogue keys.** Enter only the keys you have. Blank fields keep saved keys.
@@ -43,16 +43,16 @@ Updates reuse the API keys for the same user account on the same computer. Leave
 
 These packages have no verified publisher signature. Compare the SHA-256 of your download with the value under its filename to check that it matches the published copy.
 
-**Windows 3.0.2 · Linux 3.0.1**
+**Windows 3.0.2 · Linux 3.0.2**
 
 **Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Windows-Setup.exe)
 
 `16adde606097bea22fb84d29d2b6fb25eda6a38abe9ad93375dca64826a9e1ed`
 
-**Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.deb)
+**Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 
-`a0af5d0b4f750e5282cbf61914c63f3896a4df342a287b61707dc676bc59aa45`
+`64bf484a45780a5953357a98fe89a0339c8eef9d3c32e0368734679e464c61e3`
 
-**Linux TAR.GZ** · [`ReviewResearchStudio-Linux.tar.gz`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.tar.gz)
+**Linux TAR.GZ** · [`ReviewResearchStudio-Linux.tar.gz`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.tar.gz)
 
-`af39a751ba4fcc50bb3260feec2794eef934c540523c0fe42e202e168cf6c96b`
+`c5651c59a854e2b57930db21c30032e7474495bee66e3fa7fb0dcf4c01cbc89a`

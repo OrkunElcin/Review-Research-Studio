@@ -8,13 +8,13 @@
 
 <p align="center">
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows-tr.svg" width="32%" alt="Windows kurulum dosyasını indir"></a>
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive-tr.svg" width="32%" alt="Linux TAR.GZ arşivini indir"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive-tr.svg" width="32%" alt="Linux TAR.GZ arşivini indir"></a>
 </p>
 
-**Windows 3.0.2** · x64 · **Linux 3.0.1** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.tr.md#paketler) · [Sürüm notları](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.2)
+**Windows 3.0.2** · x64 · **Linux 3.0.2** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.tr.md#paketler) · [Sürüm notları](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.2)
 
-**Windows 3.0.2** · Qwen3.5 4B modelini Ollama olmadan işlemcide kullanabilirsiniz. Paper Reader 2.2.1 açıkken iki uygulama uyumlu isteklerde aynı modeli paylaşabilir.
+**3.0.2’deki yenilikler** · Qwen3.5 4B modelini Ollama olmadan işlemcide kullanabilirsiniz. Paper Reader 2.2.1 açıkken iki uygulama uyumlu isteklerde aynı modeli paylaşabilir.
 
 Ubuntu veya Debian’da uygulama menüsüne eklemek için **DEB** paketini seçin. Bir klasörden çalıştırmak için **TAR.GZ** arşivini indirin. Paketlerde doğrulanmış yayıncı imzası yoktur. Bu sürüm için henüz macOS paketi bulunmuyor.
 

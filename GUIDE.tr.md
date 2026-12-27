@@ -6,7 +6,7 @@
 
 **Windows x64** için kurulum dosyasını açın. İngilizce veya Türkçeyi, ardından kurulum klasörünü ve kısayolları seçin. İlk kurulumda boş bir klasör, güncellemede kayıtlı klasörü kullanın. Eski 2.x sürümü ayrı bir klasörde kurulu kalabilir. Aynı projeyi iki sürümde aynı anda açmayın.
 
-**Linux x86-64** paketleri Ubuntu 22.04 üzerinde sınandı. Uyumlu bir masaüstü, glibc 2.35 veya üzeri ve sistem grafik kütüphaneleri gerekir. Python pakete dâhildir.
+**Linux x86-64** paketleri Ubuntu 22.04 üzerinde sınandı. Uyumlu bir masaüstü, glibc 2.35 veya üzeri ve sistem grafik kütüphaneleri gerekir. Taşınabilir arşivde yerel Qwen için libgomp1 ile OpenSSL 3 gerekir. Python pakete dâhildir.
 
 | Seçenek | Kurulum | Kaldırma |
 | :--- | :--- | :--- |
@@ -19,7 +19,7 @@
 
 [![İngilizce kurulum ekranında Qwen, anlamsal sıralama ve ekran kartı seçenekleri](images/setup.png)](images/setup.png)
 
-Windows’ta Otomatik veya CPU seçeneğiyle Qwen3.5 4B için llama.cpp kullanılabilir. Model ayrıca indirilir. Aynı dosyayla çalışan Paper Reader ve Studio en fazla 8.192 token bağlam isteyen uyumlu istekleri sırayla işleyebilir.
+Windows ve Linux’ta Otomatik veya CPU seçeneğiyle Qwen3.5 4B için llama.cpp kullanılabilir. Model ayrıca indirilir. Aynı dosyayla çalışan Paper Reader ve Studio en fazla 8.192 token bağlam isteyen uyumlu istekleri sırayla işleyebilir.
 
 1. **Bileşenler.** Tam kurulum desteklenen seçenekleri işaretler. Özel kurulumda yerel Qwen, anlamsal sıralama ve desteklenen donanım hızlandırmasını ayrı ayrı seçebilirsiniz. Önerilen model bilgisayara göre değişir. Ek indirmeler birkaç GB tutabilir.
 2. **Katalog anahtarları.** Yalnızca sahip olduğunuz anahtarları girin. Boş alanlar kayıtlı anahtarları silmez.
@@ -43,16 +43,16 @@ Aynı bilgisayarda aynı kullanıcı hesabıyla güncelleme yaptığınızda API
 
 Paketlerin doğrulanmış yayıncı imzası yoktur. İndirdiğiniz dosyanın SHA-256 değerini aşağıdaki değerle karşılaştırın. Eşleşme dosyanın yayımlanan kopyayla aynı olduğunu kontrol etmenizi sağlar.
 
-**Windows 3.0.2 · Linux 3.0.1**
+**Windows 3.0.2 · Linux 3.0.2**
 
 **Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Windows-Setup.exe)
 
 `16adde606097bea22fb84d29d2b6fb25eda6a38abe9ad93375dca64826a9e1ed`
 
-**Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.deb)
+**Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 
-`a0af5d0b4f750e5282cbf61914c63f3896a4df342a287b61707dc676bc59aa45`
+`64bf484a45780a5953357a98fe89a0339c8eef9d3c32e0368734679e464c61e3`
 
-**Linux TAR.GZ** · [`ReviewResearchStudio-Linux.tar.gz`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.tar.gz)
+**Linux TAR.GZ** · [`ReviewResearchStudio-Linux.tar.gz`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.tar.gz)
 
-`af39a751ba4fcc50bb3260feec2794eef934c540523c0fe42e202e168cf6c96b`
+`c5651c59a854e2b57930db21c30032e7474495bee66e3fa7fb0dcf4c01cbc89a`
