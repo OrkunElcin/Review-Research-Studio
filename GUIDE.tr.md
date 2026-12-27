@@ -19,7 +19,9 @@
 
 [![İngilizce kurulum ekranında Qwen, anlamsal sıralama ve ekran kartı seçenekleri](images/setup.png)](images/setup.png)
 
-1. **Bileşenler.** Tam kurulum desteklenen seçenekleri işaretler. Özel kurulumda yerel Ollama ve Qwen, anlamsal sıralama ve desteklenen donanım hızlandırmasını ayrı ayrı seçebilirsiniz. Önerilen model bilgisayara göre değişir. Ek indirmeler birkaç GB tutabilir.
+Windows’ta Otomatik veya CPU seçeneğiyle Qwen3.5 4B için llama.cpp kullanılabilir. Model ayrıca indirilir. Aynı dosyayla çalışan Paper Reader ve Studio en fazla 8.192 token bağlam isteyen uyumlu istekleri sırayla işleyebilir.
+
+1. **Bileşenler.** Tam kurulum desteklenen seçenekleri işaretler. Özel kurulumda yerel Qwen, anlamsal sıralama ve desteklenen donanım hızlandırmasını ayrı ayrı seçebilirsiniz. Önerilen model bilgisayara göre değişir. Ek indirmeler birkaç GB tutabilir.
 2. **Katalog anahtarları.** Yalnızca sahip olduğunuz anahtarları girin. Boş alanlar kayıtlı anahtarları silmez.
 3. **Bulut YZ.** İsteğe bağlıdır. Etkinleştirmeden önce hangi verilerin hizmet sağlayıcısına gönderileceğini inceleyin.
 4. **Gözden geçirme.** Seçimlerinizi denetleyin ve indirmeleri başlatmak için **Uygula**’ya basın.
@@ -41,11 +43,11 @@ Aynı bilgisayarda aynı kullanıcı hesabıyla güncelleme yaptığınızda API
 
 Paketlerin doğrulanmış yayıncı imzası yoktur. İndirdiğiniz dosyanın SHA-256 değerini aşağıdaki değerle karşılaştırın. Eşleşme dosyanın yayımlanan kopyayla aynı olduğunu kontrol etmenizi sağlar.
 
-**3.0.1**
+**Windows 3.0.2 · Linux 3.0.1**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Windows-Setup.exe)
 
-`d75035897d83f0f7a107b0675a7baddaf2d5bb14e30ec7417409817bf94be23f`
+`16adde606097bea22fb84d29d2b6fb25eda6a38abe9ad93375dca64826a9e1ed`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.deb)
 

@@ -19,7 +19,9 @@ The wizard opens on first launch. Choose **Not now** to postpone it. Reopen it f
 
 [![Custom setup with a recommended Qwen model, semantic ranking and optional GPU acceleration](images/setup.png)](images/setup.png)
 
-1. **Components.** Full setup selects all supported options. Custom setup lets you choose local Ollama and Qwen, semantic search and supported hardware acceleration separately. The recommended model depends on the computer. Optional downloads can add several GB.
+On Windows, Automatic or CPU can use llama.cpp for Qwen3.5 4B. Download the weights separately. With the same model file, Studio can share Paper Reader’s local model for requests with contexts up to 8,192 tokens. Requests run one at a time.
+
+1. **Components.** Full setup selects all supported options. Custom setup lets you choose local Qwen, semantic search and supported hardware acceleration separately. The recommended model depends on the computer. Optional downloads can add several GB.
 2. **Catalogue keys.** Enter only the keys you have. Blank fields keep saved keys.
 3. **Cloud AI.** Optional. Review what the selected provider receives before enabling access.
 4. **Review.** Check your choices and choose **Apply** to begin downloading.
@@ -41,11 +43,11 @@ Updates reuse the API keys for the same user account on the same computer. Leave
 
 These packages have no verified publisher signature. Compare the SHA-256 of your download with the value under its filename to check that it matches the published copy.
 
-**3.0.1**
+**Windows 3.0.2 · Linux 3.0.1**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Windows-Setup.exe)
 
-`d75035897d83f0f7a107b0675a7baddaf2d5bb14e30ec7417409817bf94be23f`
+`16adde606097bea22fb84d29d2b6fb25eda6a38abe9ad93375dca64826a9e1ed`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.deb)
 

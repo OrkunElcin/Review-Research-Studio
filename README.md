@@ -7,12 +7,14 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows.svg" width="32%" alt="Download the Windows installer"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows.svg" width="32%" alt="Download the Windows installer"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Download the Linux DEB package"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive.svg" width="32%" alt="Download the portable Linux TAR.GZ archive"></a>
 </p>
 
-**3.0.1** · Windows x64 · Linux x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.1)
+**Windows 3.0.2** · x64 · **Linux 3.0.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.2)
+
+**Windows 3.0.2** · Run Qwen3.5 4B locally on CPU without Ollama. When Paper Reader 2.2.1 is running, both apps can use the same loaded model for compatible requests.
 
 For Ubuntu or Debian, choose **DEB** to add Studio to the applications menu. Choose **TAR.GZ** to run it from a folder. These packages have no verified publisher signature. A macOS build is currently unavailable.
 
