@@ -7,18 +7,20 @@
 ## Paketi indir
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.0/ReviewResearchStudio-3.0.0-Windows-Setup.exe"><img src="images/windows-tr.svg" width="32%" alt="Windows kurulum dosyasını indir"></a>
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.0/ReviewResearchStudio-3.0.0-Linux.deb"><img src="images/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.0/ReviewResearchStudio-3.0.0-Linux.tar.gz"><img src="images/archive-tr.svg" width="32%" alt="Linux TAR.GZ arşivini indir"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows-tr.svg" width="32%" alt="Windows kurulum dosyasını indir"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive-tr.svg" width="32%" alt="Linux TAR.GZ arşivini indir"></a>
 </p>
 
-**3.0.0** · Windows x64 · Linux x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.tr.md#paketler) · [Sürüm notları](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.0)
+**3.0.1** · Windows x64 · Linux x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.tr.md#paketler) · [Sürüm notları](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.1)
 
 Ubuntu veya Debian’da uygulama menüsüne eklemek için **DEB** paketini seçin. Bir klasörden çalıştırmak için **TAR.GZ** arşivini indirin. Paketlerde doğrulanmış yayıncı imzası yoktur. Bu sürüm için henüz macOS paketi bulunmuyor.
 
 [![Nikel bazlı süper alaşımlarla ilgili örnek proje, araştırma konuları ve düzenlenebilir Boolean sorguları](images/research.png)](images/research.png)
 
 ## Özellikler
+
+**Tez araması.** Bir tez başlığını yazın. İlk 100 adayda bulunan eşleşmeler hemen görünür. Sorgu başına kayıt sayısını **0** yaparsanız diğer sonuçlar geldikçe listeye eklenir. **Durdur** ile aramayı kesip o ana kadar gelen kayıtları Excel’e aktarabilirsiniz.
 
 | Birden fazla katalogda arama | Okuma listelerini karşılaştırma |
 | :--- | :--- |

@@ -7,18 +7,20 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.0/ReviewResearchStudio-3.0.0-Windows-Setup.exe"><img src="images/windows.svg" width="32%" alt="Download the Windows installer"></a>
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.0/ReviewResearchStudio-3.0.0-Linux.deb"><img src="images/debian.svg" width="32%" alt="Download the Linux DEB package"></a>
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.0/ReviewResearchStudio-3.0.0-Linux.tar.gz"><img src="images/archive.svg" width="32%" alt="Download the portable Linux TAR.GZ archive"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows.svg" width="32%" alt="Download the Windows installer"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Download the Linux DEB package"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.1/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive.svg" width="32%" alt="Download the portable Linux TAR.GZ archive"></a>
 </p>
 
-**3.0.0** · Windows x64 · Linux x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.0)
+**3.0.1** · Windows x64 · Linux x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.1)
 
 For Ubuntu or Debian, choose **DEB** to add Studio to the applications menu. Choose **TAR.GZ** to run it from a folder. These packages have no verified publisher signature. A macOS build is currently unavailable.
 
 [![Research workspace with a sample review on nickel-based superalloys, its topics and editable Boolean queries](images/research.png)](images/research.png)
 
 ## Features
+
+**Thesis search.** Enter a thesis title to check the first 100 candidates. Set **Records per query** to **0** to keep adding results as each page arrives. You can stop at any time and export the results already shown.
 
 | Search multiple catalogues | Compare reading lists |
 | :--- | :--- |
