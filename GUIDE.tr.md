@@ -21,7 +21,7 @@
 
 Windows’ta desteklenen NVIDIA kartlarında CUDA, AMD ve Intel Arc dahil uyumlu kartlarda Vulkan kullanılabilir. Kurulum uygun CUDA bileşenlerini indirebilir. Gerekirse işlemci devreye girer. Qwen modelini kurulumda veya ayarlardan seçip indirin. Modeli paylaşmak için iki uygulamayı aynı Windows hesabında çalıştırıp aynı GGUF dosyasını seçin. En fazla 8.192 token bağlam isteyen uyumlu istekler sırayla işlenir. Bir süre kullanılmadığında modelin yeniden yüklenmesi zaman alabilir. Linux 3.0.2 yerel Qwen3.5 4B modelini işlemcide çalıştırır.
 
-Windows 3.0.5 sürümünde iki Qwen süresini de **Kaynaklar ve ayarlar → Yerel YZ · Qwen** bölümünden değiştirebilirsiniz. Süreler Paper Reader 2.2.3 ile ortaktır. Varsayılan ayarlarda Qwen, bellek azsa 45 saniye boşta kaldığında uyur ve 300 saniye kullanılmadığında kapanır.
+Windows 3.0.4 sürümünde iki Qwen süresini de **Kaynaklar ve ayarlar → Yerel YZ · Qwen** bölümünden değiştirebilirsiniz. Süreler Paper Reader 2.2.3 ile ortaktır. Varsayılan ayarlarda Qwen, bellek azsa 45 saniye boşta kaldığında uyur ve 300 saniye kullanılmadığında kapanır.
 
 İki süre de son yanıt tamamlandığında başlar. Uyku süresini sıfırlarsanız otomatik uyku kapanır. Bellekte tutma süresini sıfırlarsanız model her istekten sonra kapanır. Uygulamalar ayrı ayrı da çalışır. İki pencerede aynı anda değişiklik yaparsanız ikinci pencere kaydetmeden önce güncel değerleri gösterir. Bellek kritik düzeye inerse boşta bekleyen model daha erken kapanabilir.
 
@@ -32,12 +32,6 @@ Windows 3.0.5 sürümünde iki Qwen süresini de **Kaynaklar ve ayarlar → Yere
 5. **İlerleme.** İndirmeleri izleyin. Daha sonra **Kurulum** ekranından eksik bileşenleri kurabilirsiniz.
 
 Programda **F1** ile tam kılavuzu açabilirsiniz. Bilgisayarınızdaki bir PDF’yi sonuçla eşleştirmek için Excel’de **PDF Path** sütununa dosyanın tam yolunu veya Excel dosyasına göre konumunu yazın. Studio, internetten açtığı PDF’leri yeniden kullanmak için saklar. Başka bir PDF bağlantısı açıldığında yedi günden eski kopyaları denetler.
-
-## Windows’ta yayın türü seçimi
-
-**Araştırma** ekranında Boolean alanının üstündeki **Makale**, **Derleme** ve **Tez** kutularından istediklerinizi seçin. Seçiminiz projedeki tüm konulara uygulanır. Yalnızca **Derleme** işaretliyse Excel’de konu sayfaları 1R, 2R şeklinde sıralanır.
-
-Terimleri incelemek için sekme adına tıklayın. Yayın türünü aramaya eklemek veya çıkarmak için kutuyu kullanın. **Değişiklikleri kaydet** seçiminizi projede saklar. **Excel’i yeniden oluştur** ile mevcut sonuçları yeni istek göndermeden daraltabilirsiniz. Önceki aramada yer almayan bir türü eklemek için **Literatürü tara** düğmesine yeniden basın.
 
 ## İlk açılış ve fabrika ayarları
 
@@ -53,11 +47,11 @@ Aynı bilgisayarda aynı kullanıcı hesabıyla güncelleme yaptığınızda API
 
 Paketlerin doğrulanmış yayıncı imzası yoktur. İndirdiğiniz dosyanın SHA-256 değerini aşağıdaki değerle karşılaştırın. Eşleşme dosyanın yayımlanan kopyayla aynı olduğunu kontrol etmenizi sağlar.
 
-**Windows 3.0.5 · Linux 3.0.2**
+**Windows 3.0.4 · Linux 3.0.2**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.5/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe)
 
-`24728268e7a1992c72e9485f4781ca78743e48cfa053c9f5b7d1cda583162adb`
+`c3c7e547aad4e9a6d976679ac9e302389e4a3f5663b10443b1c34f473dfcd276`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 

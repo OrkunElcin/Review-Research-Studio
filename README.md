@@ -7,18 +7,18 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.5/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows.svg" width="32%" alt="Download the Windows installer"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows.svg" width="32%" alt="Download the Windows installer"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Download the Linux DEB package"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive.svg" width="32%" alt="Download the portable Linux TAR.GZ archive"></a>
 </p>
 
-**Windows 3.0.5** · x64 · **Linux 3.0.2** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.5)
+**Windows 3.0.4** · x64 · **Linux 3.0.2** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.4)
 
-**Windows update** · In **Research**, check **Article**, **Review** or **Thesis** above the Boolean editor. The selection applies to every topic in your project. For a review-only search, check **Review** and clear the other two boxes. Excel will include topic sheets 1R, 2R and so on.
+**Windows update** · Windows 3.0.4 shares both Qwen timers with Paper Reader 2.2.3. Open **Sources & settings → Local AI · Qwen** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
 
 For Ubuntu or Debian, choose **DEB** to add Studio to the applications menu. Choose **TAR.GZ** to run it from a folder. These packages have no verified publisher signature. A macOS build is currently unavailable. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
 
-[![Research with only Review checked for all three topics in the sample project](images/research.png)](images/research.png)
+[![Research workspace with a sample review on nickel-based superalloys, its topics and editable Boolean queries](images/research.png)](images/research.png)
 
 ## Features
 
