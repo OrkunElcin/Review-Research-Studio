@@ -21,7 +21,7 @@ The wizard opens on first launch. Choose **Not now** to postpone it. Reopen it f
 
 Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 3.0.2, the local Qwen3.5 4B engine runs on the CPU.
 
-Windows 3.0.4 shares both Qwen timers with Paper Reader 2.2.3. Open **Sources & settings → Local AI · Qwen** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
+Windows 3.0.5 shares both Qwen timers with Paper Reader 2.2.3. Open **Sources & settings → Local AI · Qwen** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
 
 Both timers start when the last request finishes. Set the sleep delay to zero to disable automatic sleep, or the keep-alive time to zero to unload after each request. The apps also work independently. If you edit both windows at once, the second window shows the latest values for review before saving. Critical memory pressure can release the idle model sooner.
 
@@ -32,6 +32,12 @@ Both timers start when the last request finishes. Set the sleep delay to zero to
 5. **Progress.** Watch the downloads. Use **Setup** later to install missing components.
 
 Press **F1** for the full guide. To associate a local PDF with a result, add a **PDF Path** column in Excel with the full path or a path relative to the workbook. Studio caches downloaded PDFs for reuse and checks for copies older than seven days when you open another remote PDF.
+
+## Choosing publication types on Windows
+
+In **Research**, check **Article**, **Review** or **Thesis** above the Boolean editor. The selection applies to every topic in your project. For a review-only search, check **Review** and clear the other two boxes. Excel will include topic sheets 1R, 2R and so on.
+
+Click the tab name to inspect terms. Use the checkbox to include or exclude that type. **Save changes** stores your choices in the project. **Rebuild Excel** can narrow a saved search without sending more requests. To include a type missing from the last search, run **Search literature** again.
 
 ## First launch and factory settings
 
@@ -47,11 +53,11 @@ Updates reuse the API keys for the same user account on the same computer. Leave
 
 These packages have no verified publisher signature. Compare the SHA-256 of your download with the value under its filename to check that it matches the published copy.
 
-**Windows 3.0.4 · Linux 3.0.2**
+**Windows 3.0.5 · Linux 3.0.2**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.5/ReviewResearchStudio-Windows-Setup.exe)
 
-`c3c7e547aad4e9a6d976679ac9e302389e4a3f5663b10443b1c34f473dfcd276`
+`24728268e7a1992c72e9485f4781ca78743e48cfa053c9f5b7d1cda583162adb`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 
