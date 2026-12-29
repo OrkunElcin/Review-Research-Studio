@@ -7,14 +7,14 @@
 ## Paketi indir
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows-tr.svg" width="32%" alt="Windows kurulum dosyasını indir"></a>
+<a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.6/ReviewResearchStudio-Windows-Setup.exe"><img src="images/windows-tr.svg" width="32%" alt="Windows kurulum dosyasını indir"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb"><img src="images/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
 <a href="https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.tar.gz"><img src="images/archive-tr.svg" width="32%" alt="Linux TAR.GZ arşivini indir"></a>
 </p>
 
-**Windows 3.0.4** · x64 · **Linux 3.0.2** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.tr.md#paketler) · [Sürüm notları](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.4)
+**Windows 3.0.6** · x64 · **Linux 3.0.2** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.tr.md#paketler) · [Sürüm notları](https://github.com/OrkunElcin/Review-Research-Studio/releases/tag/v3.0.6)
 
-**Windows güncellemesi** · Windows 3.0.4 sürümünde iki Qwen süresini de **Kaynaklar ve ayarlar → Yerel YZ · Qwen** bölümünden değiştirebilirsiniz. Süreler Paper Reader 2.2.3 ile ortaktır. Varsayılan ayarlarda Qwen, bellek azsa 45 saniye boşta kaldığında uyur ve 300 saniye kullanılmadığında kapanır.
+**Windows güncellemesi** · Studio, Qwen’i ve isteğe bağlı araçları kurulumda seçtiğiniz sürücüye kaydeder. Çift ekran kartlı dizüstülerde tüm kartları yeniden taramak için Yerel YZ bölümünde **Yenile** seçeneğini kullanın. [Dosya konumu ve kurulum](GUIDE.tr.md#paketler)
 
 Ubuntu veya Debian’da uygulama menüsüne eklemek için **DEB** paketini seçin. Bir klasörden çalıştırmak için **TAR.GZ** arşivini indirin. Paketlerde doğrulanmış yayıncı imzası yoktur. Bu sürüm için henüz macOS paketi bulunmuyor. Mac sürümü için Apple Silicon (M1 veya sonrası) ve macOS 15 ya da üzeri gerekiyor. Intel işlemcili Mac’ler desteklenmiyor.
 

@@ -6,6 +6,10 @@
 
 **Windows x64** için kurulum dosyasını açın. İngilizce veya Türkçeyi, ardından kurulum klasörünü ve kısayolları seçin. İlk kurulumda boş bir klasör, güncellemede kayıtlı klasörü kullanın. Eski 2.x sürümü ayrı bir klasörde kurulu kalabilir. Aynı projeyi iki sürümde aynı anda açmayın.
 
+**Windows’ta dosya konumu.** Modeller seçtiğiniz kurulum klasöründeki `StudioData/Models` dizinine yerleşir. İndirmeler, CUDA dosyaları, isteğe bağlı arama araçları, önbellekler ve yeni projeler varsayılan olarak aynı sürücüde tutulur. Mevcut Qwen dosyasını doğrulayıp buraya kopyalamak için **Modeli indir** seçeneğini kullanın. Paper Reader’ın kullandığı asıl dosya korunur. Eski projeleri bulundukları yerden açabilirsiniz. Uygulamayı kaldırdığınızda `StudioData` korunur. Windows hesabına bağlı kimlik bilgileri, kısayollar ve Paper Reader ile ortak zamanlayıcı ayarları kullanıcı profilinde kalır.
+
+**Çift ekran kartlı dizüstüler.** Yerel YZ bölümünde **Yenile** ile tüm kartları yeniden tarayın. Studio, Qwen için yeterli boş belleği olan uyumlu NVIDIA kartına öncelik verir. Sistem kartı algılasa bile model motoru kullanamayabilir. Yalnızca dahili kart görünüyorsa NVIDIA sürücüsünü kontrol edip yeniden tarayın.
+
 **Linux x86-64** paketleri Ubuntu 22.04 üzerinde sınandı. Uyumlu bir masaüstü, glibc 2.35 veya üzeri ve sistem grafik kütüphaneleri gerekir. Taşınabilir arşivde yerel Qwen için libgomp1 ile OpenSSL 3 gerekir. Python pakete dâhildir.
 
 | Seçenek | Kurulum | Kaldırma |
@@ -21,7 +25,7 @@
 
 Windows’ta desteklenen NVIDIA kartlarında CUDA, AMD ve Intel Arc dahil uyumlu kartlarda Vulkan kullanılabilir. Kurulum uygun CUDA bileşenlerini indirebilir. Gerekirse işlemci devreye girer. Qwen modelini kurulumda veya ayarlardan seçip indirin. Modeli paylaşmak için iki uygulamayı aynı Windows hesabında çalıştırıp aynı GGUF dosyasını seçin. En fazla 8.192 token bağlam isteyen uyumlu istekler sırayla işlenir. Bir süre kullanılmadığında modelin yeniden yüklenmesi zaman alabilir. Linux 3.0.2 yerel Qwen3.5 4B modelini işlemcide çalıştırır.
 
-Windows 3.0.4 sürümünde iki Qwen süresini de **Kaynaklar ve ayarlar → Yerel YZ · Qwen** bölümünden değiştirebilirsiniz. Süreler Paper Reader 2.2.3 ile ortaktır. Varsayılan ayarlarda Qwen, bellek azsa 45 saniye boşta kaldığında uyur ve 300 saniye kullanılmadığında kapanır.
+Windows 3.0.6 sürümünde iki Qwen süresini de **Kaynaklar ve ayarlar → Yerel YZ · Qwen** bölümünden değiştirebilirsiniz. Süreler Paper Reader 2.2.3 ile ortaktır. Varsayılan ayarlarda Qwen, bellek azsa 45 saniye boşta kaldığında uyur ve 300 saniye kullanılmadığında kapanır.
 
 İki süre de son yanıt tamamlandığında başlar. Uyku süresini sıfırlarsanız otomatik uyku kapanır. Bellekte tutma süresini sıfırlarsanız model her istekten sonra kapanır. Uygulamalar ayrı ayrı da çalışır. İki pencerede aynı anda değişiklik yaparsanız ikinci pencere kaydetmeden önce güncel değerleri gösterir. Bellek kritik düzeye inerse boşta bekleyen model daha erken kapanabilir.
 
@@ -47,11 +51,11 @@ Aynı bilgisayarda aynı kullanıcı hesabıyla güncelleme yaptığınızda API
 
 Paketlerin doğrulanmış yayıncı imzası yoktur. İndirdiğiniz dosyanın SHA-256 değerini aşağıdaki değerle karşılaştırın. Eşleşme dosyanın yayımlanan kopyayla aynı olduğunu kontrol etmenizi sağlar.
 
-**Windows 3.0.4 · Linux 3.0.2**
+**Windows 3.0.6 · Linux 3.0.2**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.6/ReviewResearchStudio-Windows-Setup.exe)
 
-`c3c7e547aad4e9a6d976679ac9e302389e4a3f5663b10443b1c34f473dfcd276`
+`6c27a6f902a1cee3b75e09c43a59e5fe150ced3dc3ab990d87595d74e271f5d2`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 

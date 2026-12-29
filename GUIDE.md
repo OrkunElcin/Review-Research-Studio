@@ -6,6 +6,10 @@
 
 **Windows x64** — Open the installer. Choose English or Turkish, an installation folder and shortcuts. Use an empty folder or the registered folder for an update. An older 2.x installation can stay in its own folder. Close a project in one version before opening it in the other.
 
+**Windows storage.** Studio places its models in `StudioData/Models` in the installation folder you choose. Downloads, CUDA files, optional search tools, caches and new projects use that drive by default. Select **Download model** to copy an existing compatible Qwen file after verification. Studio keeps the original for Paper Reader. You can still open existing projects in their original locations. Uninstalling preserves `StudioData`. Windows account credentials, shortcuts and shared Paper Reader timer settings stay in your profile.
+
+**Hybrid laptops.** Use **Refresh** under Local AI to check both integrated and dedicated cards. Studio prefers a compatible NVIDIA GPU with enough free memory for Qwen. A detected adapter may still be unavailable to the inference engine. Check your NVIDIA driver and refresh again if only the integrated adapter appears.
+
 **Linux x86-64** — Both packages were tested on Ubuntu 22.04. They require a compatible desktop environment, glibc 2.35 or later and system graphics libraries. Install libgomp1 and OpenSSL 3 for local Qwen in the portable archive. Python is bundled on both platforms.
 
 | Package | Install | Remove |
@@ -21,7 +25,7 @@ The wizard opens on first launch. Choose **Not now** to postpone it. Reopen it f
 
 Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 3.0.2, the local Qwen3.5 4B engine runs on the CPU.
 
-Windows 3.0.4 shares both Qwen timers with Paper Reader 2.2.3. Open **Sources & settings → Local AI · Qwen** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
+Windows 3.0.6 shares both Qwen timers with Paper Reader 2.2.3. Open **Sources & settings → Local AI · Qwen** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
 
 Both timers start when the last request finishes. Set the sleep delay to zero to disable automatic sleep, or the keep-alive time to zero to unload after each request. The apps also work independently. If you edit both windows at once, the second window shows the latest values for review before saving. Critical memory pressure can release the idle model sooner.
 
@@ -47,11 +51,11 @@ Updates reuse the API keys for the same user account on the same computer. Leave
 
 These packages have no verified publisher signature. Compare the SHA-256 of your download with the value under its filename to check that it matches the published copy.
 
-**Windows 3.0.4 · Linux 3.0.2**
+**Windows 3.0.6 · Linux 3.0.2**
 
-**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.4/ReviewResearchStudio-Windows-Setup.exe)
+**Windows x64** · [`ReviewResearchStudio-Windows-Setup.exe`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.6/ReviewResearchStudio-Windows-Setup.exe)
 
-`c3c7e547aad4e9a6d976679ac9e302389e4a3f5663b10443b1c34f473dfcd276`
+`6c27a6f902a1cee3b75e09c43a59e5fe150ced3dc3ab990d87595d74e271f5d2`
 
 **Linux DEB** · [`ReviewResearchStudio-Linux.deb`](https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux.deb)
 
